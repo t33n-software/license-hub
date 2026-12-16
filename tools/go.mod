@@ -83,7 +83,7 @@ require (
 	github.com/spf13/pflag v1.0.9 // indirect
 	github.com/t33n-software/git-governance v1.0.2-0.20260830080026-69a7b981e779 // indirect
 	github.com/t33n-software/go-quality-authority v1.1.0 // indirect
-	github.com/t33n-software/repository-governance v1.2.0 // indirect
+	github.com/t33n-software/repository-governance v1.3.0 // indirect
 	github.com/tidwall/jsonc v0.3.3 // indirect
 	github.com/urfave/cli/v3 v3.10.1 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
